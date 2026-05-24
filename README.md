@@ -19,10 +19,10 @@ This project demonstrates core backend concepts such as REST APIs, HTTP methods,
 
 # Project Structure
 app/
-├── main.py
-├── routes.py
-├── models.py 
-├── database.py
+- main.py
+- routes.py
+- models.py 
+- database.py
 
 # How to Run the Project
 
